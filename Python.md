@@ -8,4 +8,5 @@ IPython: Jupyter and the future of IPython
 3. 方便查看源代码，上面提到一个问号查看文档，两个问号就可以查看源码了，而且有高亮：
   import logging
   logging.error??
-
+4. 从MatLab迁移到Python需要注意的地方
+http://blog.csdn.net/lanchunhui/article/details/49425689 
