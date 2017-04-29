@@ -10,3 +10,5 @@ IPython: Jupyter and the future of IPython
   logging.error??
 4. 从MatLab迁移到Python需要注意的地方
 http://blog.csdn.net/lanchunhui/article/details/49425689 
+5. Python 特色 __init__ __call__ __new__
+http://blog.csdn.net/handsomekang/article/details/46672251
